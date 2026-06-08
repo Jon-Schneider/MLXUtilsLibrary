@@ -11,6 +11,8 @@ let package = Package(
     products: [
         .library(
             name: "MLXUtilsLibrary",
+            // Static linkage keeps MLX's generic Swift symbols available to release builds.
+            type: .static,
             targets: ["MLXUtilsLibrary"]
         ),
     ],
